@@ -14,6 +14,8 @@
 <p align="center">
   <a href="https://seityai.com"><strong>🌐 seityai.com</strong></a>
   &nbsp;·&nbsp;
+  <a href="mailto:info@seityai.com">✉️ info@seityai.com</a>
+  &nbsp;·&nbsp;
   <a href="https://seityai.com/#contact">Request a demonstration</a>
 </p>
 
@@ -53,7 +55,7 @@ It works like the AI assistants you already know: it answers questions, analyzes
 | 10 | **Multilingual Support** | Query in one language, search and reply in another, fully offline |
 | 11 | **Enterprise Access & REST API** | Multi-user, token-based auth, OpenAPI / Swagger, DMS integration |
 | 12 | **Open Stack & Deployment** | Open-source components, optimized local inference, no lock-in |
-| 13 | **Offline Maps & Geospatial Analysis** | *In development:* locally served map tiles, places and movements linked to sources |
+| 13 | **Offline Maps & Geospatial Analysis** | Locally served map tiles; places, movements and recurring locations linked to their sources |
 
 ## Built for
 
@@ -69,6 +71,8 @@ Justice, security, public administration and regulated industries: sectors where
 
 ## Our vision
 
+SeityAI is a project founded in 2024 from an idea by **Leonardo Lavarini** and **Andrea Cumini**.
+
 > *"Computing is not thinking. Processing is not understanding. We build the bridge between these two worlds."*
 > — Andrea Cumini
 
@@ -77,11 +81,11 @@ Justice, security, public administration and regulated industries: sectors where
 
 ## About this repository
 
-This is the public GitHub home of the Seity project. For full details, hardware requirements, air-gapped deployment and REST API integration, visit **[seityai.com](https://seityai.com)** or request a demonstration in an isolated environment.
+This is the public GitHub home of the Seity project. For full details, hardware requirements, air-gapped deployment and REST API integration, visit **[seityai.com](https://seityai.com)**, write to **[info@seityai.com](mailto:info@seityai.com)** or request a demonstration in an isolated environment.
 
 ---
 
 <p align="center">
-  © 2025 <a href="https://seityai.com">seityai.com</a> · P.IVA 05118880235<br>
+  © 2025 <a href="https://seityai.com">seityai.com</a> · <a href="mailto:info@seityai.com">info@seityai.com</a><br>
   SeityAI® is a registered trademark.
 </p>
